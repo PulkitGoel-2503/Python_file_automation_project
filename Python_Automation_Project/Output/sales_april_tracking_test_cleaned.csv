@@ -1,0 +1,11 @@
+Order_ID,Product,Category,Quantity,Price,Region,Order_Date,Total_Sales
+301,Tablet,Electronics,2.0,18000.0,North,2026-12-11,36000.0
+302,Phone,Electronics,1.0,42000.0,South,2026-12-12,42000.0
+303,Charger,Accessories,5.0,450.0,North,2026-12-13,2250.0
+304,Charger,Accessories,3.0,300.0,West,2026-12-14,900.0
+305,Laptop Stand,Accessories,2.0,850.0,East,2026-12-11,1700.0
+306,Tablet,Electronics,1.0,850.0,North,2026-12-16,850.0
+307,Earbuds,Electronics,2.0,2200.0,South,2026-12-17,4400.0
+308,Phone Case,Accessories,4.0,600.0,East,2026-12-18,2400.0
+309,Monitor,Electronics,1.0,14500.0,West,2026-12-19,14500.0
+310,Charger,Accessories,6.0,500.0,North,2026-12-20,3000.0

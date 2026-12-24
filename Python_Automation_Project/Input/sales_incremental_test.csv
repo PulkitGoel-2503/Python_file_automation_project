@@ -1,0 +1,11 @@
+Order_ID,Product,Category,Quantity,Price,Region,Order_Date
+501,Laptop,Electronics,1,55000,North,01-12-2026
+502,Mouse,Accessories,3,900,West,02-12-2026
+503,Keyboard,Accessories,,1200,South,03-12-2026
+504,,Electronics,2,18000,East,
+505,Monitor,Electronics,1,,,05-12-2026
+506,USB Cable,,5,250,North,06-12-2026
+507,Headphones,Accessories,2,1800,West,07-12-2026
+507,Headphones,Accessories,2,1800,West,07-12-2026
+508,Webcam,Electronics,,2200,South,08-12-2026
+509,Speaker,Electronics,1,3200,East,09-12-2026

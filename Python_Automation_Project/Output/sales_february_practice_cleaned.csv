@@ -1,0 +1,11 @@
+Order_ID,Product,Category,Quantity,Price,Region,Order_Date,Total_Sales
+201,Laptop,Electronics,1.0,55000.0,North,2026-12-01,55000.0
+202,Mouse,Accessories,3.0,700.0,West,2026-12-02,2100.0
+203,Keyboard,Accessories,2.0,1200.0,South,2026-12-03,2400.0
+204,Keyboard,Electronics,2.0,18000.0,East,2026-12-01,36000.0
+205,Monitor,Electronics,1.0,1500.0,North,2026-12-05,1500.0
+206,Laptop,Electronics,2.0,54000.0,North,2026-12-06,108000.0
+207,Headphones,Electronics,4.0,1500.0,West,2026-12-07,6000.0
+208,Mouse,Accessories,5.0,650.0,South,2026-12-08,3250.0
+209,Webcam,Electronics,2.0,2200.0,East,2026-12-09,4400.0
+210,Keyboard,Accessories,2.0,1100.0,North,2026-12-10,2200.0
